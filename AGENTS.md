@@ -24,7 +24,7 @@ The Git index belongs exclusively to the developer for incremental review. Leave
 
 ## Documentation
 
-- Identify the reader's task and the specific gap before adding content. Include only what the reader needs to act, decide, interpret a result, or recover from a problem.
+- Identify the reader's task and the specific gap before adding content. Assume the level of technical competence appropriate to the intended audience. Include only what the reader needs to act, decide, interpret a result, or recover from a problem. Prefer concise, actionable examples. Treat an explicit request for minimal documentation as a scope constraint.
 - Check the interface, its output, built-in help, and existing guides first. Give each topic one authoritative home and link to it elsewhere. Repeat guidance only after identifying a specific misunderstanding it would prevent at that point.
 - Describe current supported behavior in the present tense. Keep user guidance focused on visible concepts, controls, and workflows. Keep implementation details in source and tests, with developer references where needed. Leave change history in version control and task reports out of maintained guides.
 - Verify claimed requirements and limits against what enforces them. Distinguish local settings, fixtures, and development versions from product requirements.
